@@ -28,6 +28,18 @@ yarn-error.log
 !.vscode/extensions.json
 .history/*
 
+# .gitignore for Angular projects
+/dist/
+/node_modules/
+.vscode/
+.angular/
+.git-credentials
+.idea/
+.DS_Store
+npm-debug.log
+*.js.map
+*.css.map
+
 # Miscellaneous
 /.angular/cache
 .sass-cache/
